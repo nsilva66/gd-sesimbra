@@ -3,12 +3,12 @@
 let novo=false;
 const ver=x=>{for(const k of ['entrada','espera','app'])$(k).hidden=k!=x},erro=t=>$('em').textContent=t;
 const modo=n=>{novo=n;$('fe').classList.toggle('novo',n);$('et').textContent=n?'Cria a tua conta':'Entra com a tua conta';$('eb').textContent=n?'Criar conta':'Entrar';$('eo').textContent=n?'Já tenho conta':'Tenho um convite';$('ec').required=$('er').required=n;$('es').autocomplete=n?'new-password':'current-password';erro('')};
-const abrir=async()=>{ver('espera');const [a,b,c]=await Promise.all([db.from('jogadores').select('dados').order('ordem'),db.from('jogos').select('dados').order('data'),db.from('definicoes').select('chave,valor')]);
-if(a.error||b.error||c.error)throw Error('dados');
+const abrir=async()=>{ver('espera');const [a,b,c]=await Promise.all([db.from('jogadores').select('dados').order('ordem'),db.from('jogos').select('dados').order('data'),db.from('definicoes').select('chave,valor')]),pf=await db.from('perfis').select('papel,jogador_id').maybeSingle();
+if(a.error||b.error||c.error||pf.error)throw Error('dados');
 if(!a.data.length||!b.data.length){$('espera').innerHTML='A tua conta ainda não tem acesso a nenhum separador.<br><br><button id="s2" style="padding:0 22px">Sair</button>';$('s2').onclick=sair;return}
 const P=a.data.map(x=>x.dados),J=b.data.map(x=>x.dados).sort((x,y)=>(x.d+x.h).localeCompare(y.d+y.h)),V=Object.fromEntries(c.data.map(x=>[x.chave,x.valor]));
 const f=await db.storage.from('fotos').createSignedUrls(P.map(p=>p.id+'.webp'),43200),F={};for(const x of f.data||[])if(x.signedUrl)F[x.path.replace('.webp','')]=x.signedUrl;
-ver('app');iniciarApp({db,P,J,F,S:V.semanas,data:V.data_zerozero})};
+ver('app');iniciarApp({db,papel:pf.data?.papel,eu:pf.data?.jogador_id,P,J,F,S:V.semanas,data:V.data_zerozero})};
 const sair=async()=>{await db.auth.signOut({scope:'local'});location.reload()};
 const falha=()=>{ver('espera');$('espera').innerHTML='Não consegui carregar os dados. Verifica a ligação à internet.<br><br><button id="s1" style="padding:0 22px">Tentar outra vez</button>';$('s1').onclick=()=>location.reload()};
 $('eo').onclick=()=>modo(!novo);$('sair').onclick=sair;
