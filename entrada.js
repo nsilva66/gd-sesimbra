@@ -8,7 +8,7 @@ if(a.error||b.error||c.error)throw Error('dados');
 if(!a.data.length||!b.data.length){$('espera').innerHTML='A tua conta ainda não tem acesso a nenhum separador.<br><br><button id="s2" style="padding:0 22px">Sair</button>';$('s2').onclick=sair;return}
 const P=a.data.map(x=>x.dados),J=b.data.map(x=>x.dados).sort((x,y)=>(x.d+x.h).localeCompare(y.d+y.h)),V=Object.fromEntries(c.data.map(x=>[x.chave,x.valor]));
 const f=await db.storage.from('fotos').createSignedUrls(P.map(p=>p.id+'.webp'),43200),F={};for(const x of f.data||[])if(x.signedUrl)F[x.path.replace('.webp','')]=x.signedUrl;
-ver('app');iniciarApp({P,J,F,S:V.semanas,data:V.data_zerozero})};
+ver('app');iniciarApp({db,P,J,F,S:V.semanas,data:V.data_zerozero})};
 const sair=async()=>{await db.auth.signOut({scope:'local'});location.reload()};
 const falha=()=>{ver('espera');$('espera').innerHTML='Não consegui carregar os dados. Verifica a ligação à internet.<br><br><button id="s1" style="padding:0 22px">Tentar outra vez</button>';$('s1').onclick=()=>location.reload()};
 $('eo').onclick=()=>modo(!novo);$('sair').onclick=sair;
