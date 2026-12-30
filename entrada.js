@@ -8,8 +8,8 @@ if(a.error||b.error||c.error||pf.error)throw Error('dados');
 if(!a.data.length||!b.data.length){$('espera').innerHTML='A tua conta ainda não tem acesso a nenhum separador.<br><br><button id="s2" style="padding:0 22px">Sair</button>';$('s2').onclick=sair;return}
 const P=a.data.map(x=>x.dados),J=b.data.map(x=>x.dados).sort((x,y)=>(x.d+x.h).localeCompare(y.d+y.h)),V=Object.fromEntries(c.data.map(x=>[x.chave,x.valor]));
 const f=await db.storage.from('fotos').createSignedUrls(P.map(p=>p.id+'.webp'),43200),F={};for(const x of f.data||[])if(x.signedUrl)F[x.path.replace('.webp','')]=x.signedUrl;
-ver('app');iniciarApp({db,papel:pf.data?.papel,eu:pf.data?.jogador_id,P,J,F,S:V.semanas,data:V.data_zerozero})};
-const sair=async()=>{await db.auth.signOut({scope:'local'});location.reload()};
+ver('app');iniciarApp({db,url:U,key:K,papel:pf.data?.papel,eu:pf.data?.jogador_id,P,J,F,S:V.semanas,data:V.data_zerozero})};
+const sair=async()=>{try{localStorage.removeItem('lembretes');const s=await (await navigator.serviceWorker?.getRegistration())?.pushManager?.getSubscription();if(s){await db.from('notificacoes').delete().eq('endpoint',s.endpoint);await s.unsubscribe()}}catch{}await db.auth.signOut({scope:'local'});location.reload()};
 const falha=()=>{ver('espera');$('espera').innerHTML='Não consegui carregar os dados. Verifica a ligação à internet.<br><br><button id="s1" style="padding:0 22px">Tentar outra vez</button>';$('s1').onclick=()=>location.reload()};
 $('eo').onclick=()=>modo(!novo);$('sair').onclick=sair;
 $('fe').onsubmit=async e=>{e.preventDefault();const u=$('eu').value,s=$('es').value;erro('');

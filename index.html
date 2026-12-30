@@ -139,6 +139,7 @@ input[type=date]{-webkit-appearance:none;appearance:none}
 .ref{margin:0 auto;width:100%}.rw{display:grid;gap:14px;max-width:400px;text-align:left}.rw b{font-size:18px}.rw p{display:flex;justify-content:space-between;font-size:14px;margin:2px 0 5px}.rw .cor{display:grid;grid-template-columns:repeat(7,1fr)}.rw i{background:var(--k);font-style:normal;font-weight:600;font-size:15px;line-height:28px;text-align:center;color:#17131a}.rw i:nth-child(-n+2){color:#fff}
 .rp{max-width:300px;text-align:center}.rp h3{font:700 19px/1.2 var(--cond);text-transform:uppercase;margin:8px 0 12px}.rp>div{border-radius:22px;overflow:hidden}.rp>div p{display:grid;grid-template-columns:64px 1fr;margin:0;background:var(--k);font:700 18px/34px var(--cond);text-transform:uppercase;color:#2b2329;border-top:1px solid #ffffff80}.rp>div p:first-child{border:0}.rp>div b{border-right:2px solid #fff}.rp>div span{text-align:left;padding-left:12px}
 .rc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:8px;max-width:460px}.rc svg{display:block;width:100%;max-width:330px;margin:auto;border-radius:14px}.rc text{font:600 25px Barlow,sans-serif;fill:#1d1a20}
+.lb{text-align:center}.qs+.lb{margin-top:18px}.lbt{font-weight:600;max-width:520px;margin:14px auto 6px}.lb>.m{max-width:560px;margin:0 auto}.lb .bt{margin:12px 0 16px}
 </style></head><body>
 <div id="entrada" hidden><form id="fe"><img src="e/3653.webp" alt="" width="88" height="88"><h1>GD Sesimbra</h1><p class="m" id="et">Entra com a tua conta</p>
 <label class="nc">Código de convite<input id="ec" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
@@ -236,9 +237,9 @@ F=[[P,'M0,18Q30,18 31,52Q30,84 16,96L18,112Q44,122 66,124Q96,130 99,166Q106,196 
 [A,'M3,192H28Q33,200 31,212H3z'],[A,'M3,217H32V235H3z'],[A,'M3,240H32V260H3z'],[A,'M3,265H31Q32,300 18,322Q10,328 3,328z'],
 [N,'M5,334Q20,326 31,311Q30,344 8,382z'],[X,'M55,303Q68,350 58,404Q53,448 42,470Q36,440 42,396Q53,350 55,303z'],[X,'M49,314Q42,360 32,394Q22,432 25,466L34,470Q32,424 40,388Q50,346 49,314z'],[X,'M33,342Q12,388 10,426Q10,456 19,468Q17,424 28,386z'],
 [N,'M14,480Q30,470 44,480Q46,494 34,498Q18,498 14,480z'],[R,'M38,502Q55,524 48,566Q42,600 32,630Q30,560 38,502z'],[R,'M16,502Q30,530 26,628L18,630Q10,560 16,502z'],[N,'M12,640Q30,632 38,646L42,658H8z'],mao],
-C=[[P,F[0][1].replace('L46,660H6L10,560','L40,662H12L10,560')],[N,'M0,20Q27,20 27,50Q24,66 0,68z'],[N,'M3,76L10,80Q16,108 46,122Q20,134 3,130z'],
-[O,'M3,136Q34,124 62,129Q42,146 32,178Q22,200 3,198z'],[N,'M66,131Q92,132 99,164Q99,180 94,182Q84,160 64,142z'],[K,'M39,182Q46,160 58,148L76,176L74,184z'],[G,'M78,180Q93,196 95,226Q94,246 88,244Q76,216 78,180z'],[N,'M97,190Q105,208 103,228L99,232z'],
-[N,'M95,250L106,244Q116,276 124,310L116,302Q98,276 95,250z'],[N,'M110,246Q128,270 144,309L132,314Q124,276 110,246z'],[B,'M3,206Q24,202 35,188H72Q66,234 48,276Q28,256 3,256z'],[V,'M3,262Q26,262 42,288Q26,316 3,324z'],
+C=[[P,F[0][1].replace('L46,660H6L10,560','L40,662H12L10,560')],[N,'M0,20Q27,20 27,50Q24,66 0,68z'],
+[O,'M3,76L10,80Q16,108 46,121L62,129Q44,146 36,176Q26,216 3,250z'],[N,'M66,131Q92,132 99,164Q99,180 94,182Q84,160 64,142z'],[K,'M39,182Q46,160 58,148L76,176L74,184z'],[G,'M78,180Q93,196 95,226Q94,246 88,244Q76,216 78,180z'],[N,'M97,190Q105,208 103,228L99,232z'],
+[N,'M95,250L106,244Q116,276 124,310L116,302Q98,276 95,250z'],[N,'M110,246Q128,270 144,309L132,314Q124,276 110,246z'],[B,'M42,188H72Q66,234 48,276Q30,257 7,256Q32,222 42,188z'],[V,'M3,262Q26,262 42,288Q26,316 3,324z'],
 [N,'M46,290L56,286Q58,298 61,310Q46,304 38,304z'],[A,'M14,326Q30,306 48,312Q64,322 64,380Q40,386 16,396Q24,358 14,326z'],[N,'M3,330L10,328Q16,352 8,378L3,372z'],
 [X,'M10,392Q24,398 24,436Q28,480 20,508Q14,470 10,392z'],[X,'M27,400L42,392Q46,440 38,506Q30,480 32,450z'],[X,'M46,392L62,386Q66,440 52,504Q46,470 46,392z'],[R,'M24,496Q34,540 30,600Q14,598 11,570Q12,530 24,496z'],[R,'M38,498Q58,532 54,574Q50,600 35,602Q40,550 38,498z'],[N,'M18,608Q32,602 44,608Q36,634 36,660H20Q24,632 18,608z'],mao],
 lin=(a,b,c,d)=>`<path d="M${a},${b}L${c},${d}" stroke="#1d1a20" stroke-width="4" stroke-linecap="round"/>`,
@@ -268,7 +269,7 @@ if(mv=='pse'){const [R,S]=await Promise.all([tudo('pse',CP,q=>q.gte('data',a).lt
 else if(mv=='wellness')html=vwel(await tudo('wellness',CW,q=>q.eq('data',mdia)));
 else if(mv=='lesoes'){const r=await D.db.from('lesoes').select('*').order('inicio',{ascending:false});if(r.error)throw r.error;html=vles(r.data)}
 else html=await vrel()}catch(e){html=falhou()}
-if(k==mpedido&&$('mc')){$('mc').innerHTML=html}};
+if(k==mpedido&&$('mc')){$('mc').innerHTML=html;lestado()}};
 const faltam=ids=>{const f=P.filter(p=>!ids.includes(p.id));return f.length&&f.length<P.length?`<p class="m s mp">Faltam responder ${f.length}: ${f.map(nomeJ).join(', ')}.</p>`:''};
 const vpse=(R,S)=>{const s=sess(mdia),H=R.filter(r=>r.data==mdia&&r.sessao==s);mdur=S.find(x=>x.data==mdia&&x.sessao==s)?.minutos||90;
 return dianav()+`<p class="m mp">${plano(mdia)}</p>`+msum([['Respostas',`${H.length}/${P.length}`],['PSE média',num(med(H.map(r=>r.pse)))],['Carga média',num(med(H.map(r=>r.carga)),0)]])+faltam(H.map(r=>r.jogador_id))+
@@ -294,7 +295,7 @@ const vrel=async()=>{const sel=`<label class="dur rj">Ver relatório de<select i
 if(rj){const p=PJ(rj);return topo+`<div class="rn">${cara(p)}<h2>${p.nome}</h2></div>`+await vind(rj)+`<p class="cx"><button data-pv="${rj}" class="lk">Ver o ecrã deste jogador</button></p>`}
 const {R,W}=await rdados(''),cont=X=>{const m={};for(const x of X)m[x.data]=(m[x.data]||0)+1;return Object.values(m).filter(x=>x>=5).length},tot=cont(R)+cont(W),sem=rper=='epoca'?grupos([...R,...W]).length:rper/7;
 return topo+resumo(R,W)+`<section class="lista"><h2>Por jogador</h2><div class="ml r3 cab"><span></span><span>Jogador e respostas</span><span>Wellness</span><span>PSE</span><span>Carga semanal</span></div>${P.map(p=>{const r=R.filter(x=>x.jogador_id==p.id),w=W.filter(x=>x.jogador_id==p.id);return `<button class="ml r3" data-rj="${p.id}">${cara(p)}<span class="nm"><b>${nomeJ(p)}</b><small>${tot?`${r.length+w.length} de ${tot}`:'Sem respostas'}</small></span><span>${num(med(w.map(wt)))}</span><span>${num(med(r.map(x=>x.pse)))}</span><span>${num(r.length?r.reduce((a,x)=>a+x.carga,0)/sem:null,0)}</span></button>`}).join('')}</section>
-<section class="lista imp"><h2>Importar respostas do Google Forms</h2><p class="m s">Descarrega o Sheets em Ficheiro, Transferir, Microsoft Excel e escolhe-o aqui. Podes repetir: as respostas que já estão na app não mudam.</p><label class="fic">Escolher ficheiro<input type="file" id="fimp" accept=".xlsx"></label><p id="ires" role="status"></p></section>`};
+${lcartao()}<section class="lista imp"><h2>Importar respostas do Google Forms</h2><p class="m s">Descarrega o Sheets em Ficheiro, Transferir, Microsoft Excel e escolhe-o aqui. Podes repetir: as respostas que já estão na app não mudam.</p><label class="fic">Escolher ficheiro<input type="file" id="fimp" accept=".xlsx"></label><p id="ires" role="status"></p></section>`};
 // ecra do jogador
 const quest=async()=>{const id=EU||PREV,p=PJ(id),k=++mpedido;
 if(!$('mc')||!$('qz'))$('main').innerHTML=`${PREV?`<div class="top"><button data-pf class="lk">Voltar ao relatório</button></div><p class="m s mp">Assim vê a app o jogador ${nomeJ(p)}. Nada do que preencheres aqui fica guardado.</p>`:''}<div class="head"><div><h1>Questionários</h1><p class="m">${nomeJ(p)}, ${fd(new Date(),{weekday:'long',day:'numeric',month:'long'})}</p></div></div><div id="qz"></div><div id="mc"><p class="m" style="text-align:center;padding:40px 0">A carregar…</p></div><p id="mav" role="status"></p>`;
@@ -302,7 +303,7 @@ let a,b;try{const h=hoje(),q=t=>D.db.from(t).select('*').eq('jogador_id',id).eq(
 const W=w.data[0],R=r.data.find(x=>x.sessao==sess(h)),ag=new Date().toTimeString().slice(0,5),i=hini(h),fw=ag>='16:00'&&!PREV,cedo=i&&ag<i&&!PREV;
 a=`<p class="m mp">Hoje: ${plano(h).replace(/^./,c=>c.toLowerCase())}</p><div class="qs"><section class="lista"><h2>Wellness</h2><p class="m s">Antes do treino ou jogo, até às 16h</p>${qab=='w'?formw(id,W):`<p class="qe">${W?'Respondido':fw?'O prazo de hoje já terminou':'Por responder'}</p>${fw?'':`<div class="bt"><button class="${W?'':'pr'}" data-qa="w">${W?'Alterar':'Responder'}</button></div>`}`}</section>
 <section class="lista"><h2>PSE</h2><p class="m s">Depois do treino ou jogo, até às 24h</p>${qab=='p'?`<form class="wf" data-pf2="${id}">${TQ('Questionário PSE - Percepção Subjetiva de Esforço')}<p class="m s">Este questionário tem como objetivo avaliar a intensidade com que percecionaste o treino ou o jogo de hoje. Responde de forma sincera, preferencialmente logo após o final da atividade, para que possamos monitorizar a carga interna e ajustar o planeamento dos treinos de forma mais eficaz.</p>${ESCP}<fieldset><legend>Percepção Subjetiva de Esforço${OB}</legend><div class="esc">${[1,2,3,4,5,6,7,8,9,10].map(x=>`<label><input type="radio" name="pse" value="${x}" required${R&&R.pse==x?' checked':''}><span>${x}</span></label>`).join('')}</div><p class="m s ex"><span>Atividade Muito Leve</span><span>Esforço Máximo</span></p></fieldset><div class="bt"><button class="pr">Enviar</button></div></form>`:`<p class="qe">${R?`Respondido: ${R.pse}, ${PSEN[R.pse].toLowerCase()}`:cedo?`Abre às ${i}`:'Por responder'}</p>${cedo&&!R?'':`<div class="bt"><button class="${R?'':'pr'}" data-qa="p">${R?'Alterar':'Responder'}</button></div>`}`}</section></div>`;b=`<h2 class="ct">Os meus resultados</h2>${persel()}${v}`}catch{a='';b=falhou()}
-if(k==mpedido&&$('qz')){$('qz').innerHTML=a;$('mc').innerHTML=b}};
+if(k==mpedido&&$('qz')){$('qz').innerHTML=a+(qab?'':lcartao());$('mc').innerHTML=b;lestado()}};
 const redes=()=>EU||PREV?quest():medico();
 // importar o Excel das respostas do Forms
 const folha=async f=>{const b=await f.arrayBuffer(),v=new DataView(b),u=new Uint8Array(b);let e=b.byteLength-22;while(e>=0&&v.getUint32(e,true)!=0x06054b50)e--;if(e<0)throw 'x';const F={};let o=v.getUint32(e+16,true);for(let i=v.getUint16(e+10,true);i--;){const m=v.getUint16(o+10,true),c=v.getUint32(o+20,true),l=v.getUint16(o+28,true),l2=v.getUint16(o+30,true)+v.getUint16(o+32,true),h=v.getUint32(o+42,true);F[new TextDecoder().decode(u.subarray(o+46,o+46+l))]={m,c,h};o+=46+l+l2}
@@ -361,6 +362,26 @@ if(ds.wf){for(const q of [...WQ,['prontidao']])v[q[0]]=+v[q[0]];v.zonas=D0.getAl
 if(v.estado!='alta')v.alta='';for(const k of ['previsao','alta'])v[k]=v[k]||null;
 if(v.previsao&&v.previsao<v.inicio||v.alta&&v.alta<v.inicio)return maviso('O regresso e a alta não podem ser antes da data da lesão.',1);
 v.atualizado_em=new Date().toISOString();if(await guardar(medit.id?D.db.from('lesoes').update(v).eq('id',medit.id):D.db.from('lesoes').insert(v))){medit=null;await medico();scrollTo(0,0)}});
+// lembretes: avisos no telemovel, 15 minutos antes do limite de cada questionario
+const LB={sup:'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window,ios:/iP(hone|ad|od)/.test(navigator.userAgent)||/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1,app:matchMedia('(display-mode: standalone)').matches||navigator.standalone===true};
+const lcartao=()=>`<section class="lista lb"><h2>Lembretes</h2><p class="m s">${EU?'Recebe um aviso às 15:45, se faltar o Wellness, e às 23:45, se faltar a PSE. Só em dias de treino ou jogo.':'Cada jogador pode ativar avisos no telemóvel dele: às 15:45, se faltar o Wellness, e às 23:45, se faltar a PSE. Só em dias de treino ou jogo. Tu podes experimentar aqui, neste aparelho, com um aviso de teste.'}</p><div id="lb" role="status"></div></section>`;
+const lsub=async()=>(await navigator.serviceWorker.getRegistration())?.pushManager.getSubscription();
+const lfn=async o=>{const {data}=await D.db.auth.getSession(),r=await fetch(D.url+'/functions/v1/lembretes',{...o,headers:{apikey:D.key,...(o.method?{authorization:'Bearer '+data.session.access_token}:{})}});if(!r.ok)throw Error('lembretes');return r.json()};
+const lguardar=async()=>{const {chave}=await lfn({});await navigator.serviceWorker.register('sw.js');const g=await navigator.serviceWorker.ready;await (await g.pushManager.getSubscription())?.unsubscribe();
+const s=await g.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:chave}),k=s.toJSON().keys,r=await D.db.from('notificacoes').insert({endpoint:s.endpoint,p256dh:k.p256dh,auth:k.auth});if(r.error){await s.unsubscribe();throw r.error}try{localStorage.lembretes='1'}catch{}};
+const lestado=async msg=>{if(!$('lb'))return;const p=(t,b='')=>{if($('lb'))$('lb').innerHTML=`<p class="lbt">${t}</p>${msg?`<p class="m s">${msg}</p>`:''}${b?`<div class="bt">${b}</div>`:''}`};
+if(LB.ios&&!LB.app)return p('No iPhone, primeiro adiciona a app ao ecrã principal: abre esta página no Safari, toca em Partilhar e depois em "Adicionar ao ecrã principal". Abre a app pelo novo ícone, entra com a tua conta e ativa aqui os lembretes.');
+if(!LB.sup)return p(LB.ios?'Este iPhone precisa do iOS 16.4 ou mais recente para receber lembretes.':'Este navegador não permite receber lembretes. Experimenta com o Chrome.');
+if(Notification.permission=='denied')return p('As notificações estão bloqueadas neste aparelho. Autoriza-as nas definições do telemóvel ou do navegador, para a app GD Sesimbra.');
+let on=false;try{const s=await lsub();if(s&&Notification.permission=='granted'){const r=await D.db.from('notificacoes').select('endpoint').eq('endpoint',s.endpoint);if(r.error)throw r.error;on=r.data.length>0}
+if(!on&&Notification.permission=='granted'&&localStorage.lembretes=='1'){await lguardar();on=true}}catch{return p('Não consegui confirmar os lembretes. Verifica a ligação à internet.','<button data-lb="ver">Tentar outra vez</button>')}
+on?p('Lembretes ativos neste aparelho','<button data-lb="teste">Enviar aviso de teste</button><button data-lb="off">Desativar</button>'):p('Os lembretes estão desligados neste aparelho','<button class="pr" data-lb="on">Ativar lembretes</button>')};
+document.addEventListener('click',async e=>{const b=e.target.closest?.('[data-lb]');if(!b)return;const a=b.dataset.lb;let m='';
+const pm=a=='on'?Notification.requestPermission():0;b.disabled=true;
+try{if(a=='on'){if(await pm=='granted'){await lguardar();m='Já está. Podes enviar um aviso de teste para confirmar.'}else m='Sem a tua autorização, os avisos não chegam.'}
+else if(a=='off'){try{localStorage.removeItem('lembretes')}catch{}const s=await lsub();if(s){const r=await D.db.from('notificacoes').delete().eq('endpoint',s.endpoint);if(r.error)throw r.error;await s.unsubscribe()}}
+else if(a=='teste')m=(await lfn({method:'POST'})).enviados?'Aviso enviado. Deve chegar dentro de segundos.':'O aviso não foi aceite. Desativa os lembretes e volta a ativar.'}
+catch{m='Não resultou. Verifica a ligação à internet e tenta outra vez.'}await lestado(m)});
 
 let y=0,was='',back=false;const pos={};
 const route=()=>{if(typeof quest!='undefined'&&EU){document.body.classList.add('jog');quest();return}const h=location.hash.slice(1),p=P.find(x=>'jogador-'+x.id==h),g=J.find(x=>'jogo-'+x.id==h),v=typeof medico!='undefined'&&/^medico(-|$)/.test(h)?'medico':p||h=='plantel'?'plantel':g||h=='calendario'?'calendario':'semana',list=p||g?'':v;
@@ -374,4 +395,4 @@ addEventListener('hashchange',route);
 window.claude?.hot?.snapshot?.(()=>({q,ord,cv,cm}));
 const boot=d=>{if(d?.ord){q=d.q||'';ord=d.ord;cv=d.cv||cv;cm=d.cm||cm}route()};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
-}</script><script src="supabase.js"></script><script src="entrada.js?v=0edf3df4"></script></body></html>
+}</script><script src="supabase.js"></script><script src="entrada.js?v=70913010"></script></body></html>
